@@ -1,0 +1,8 @@
+Third-party components:
+- third_party/eigenscore/EDM — NVIDIA EDM support code (dnnlib, torch_utils),
+  vendored via the EigenScore repository, used only to unpickle the frozen EDM
+  checkpoints. Subject to NVIDIA's original license (non-commercial); see the
+  EDM / EigenScore repositories for terms. The EDM checkpoints themselves are
+  not redistributed here.
+- third_party/guided-diffusion — OpenAI guided-diffusion (MIT), vendored for the
+  FFHQ-256 backbone; its LICENSE file is included alongside it.
